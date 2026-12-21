@@ -182,7 +182,7 @@
           ("n" "literature note" plain (file "roam-templates/literature-note.org")
            :if-new
            (file+head
-            "%(expand-file-name (or citar-org-roam-subdir \"\") org-roam-directory)/literature/${citar-citekey}.org"
+            "literature/${citar-citekey}.org"
             "#+title: ${note-title} (${citar-date})\n#+created: %U\n#+last_modified: %U")
            :unnarrowed t))))
 

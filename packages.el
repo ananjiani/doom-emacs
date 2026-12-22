@@ -64,6 +64,7 @@
 (package! org-mcp)
 (package! nov)
 (package! code-cells)
+(package! valign)
 ;; ponytail: Doom pins broken Ghostel v0.43; remove when :term ghostel pins >= v0.44.
 (package! ghostel :pin "2191afe3049fc785c6fd2b1ab6b826daf500ffbe")
 (package! evil-ghostel :pin "2191afe3049fc785c6fd2b1ab6b826daf500ffbe")

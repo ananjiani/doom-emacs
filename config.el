@@ -584,3 +584,6 @@
                                        diagnostic))
                                    diagnostics))))
             params))))
+
+(use-package! valign
+  :hook (org-mode . valign-mode))
